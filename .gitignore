@@ -1,0 +1,6 @@
+.DS_Store
+build/
+qa/
+*.docx
+assets/ai-agent-workspace.png
+assets/keegan-avatar.jpg
